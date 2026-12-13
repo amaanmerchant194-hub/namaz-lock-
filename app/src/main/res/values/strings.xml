@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Namaz Lock</string>
+    <string name="a11y_desc">Namaz Lock blocks other apps during prayer time.</string>
+</resources>
