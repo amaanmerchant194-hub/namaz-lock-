@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982960213670",
+    "project_id": "namaz-lock",
+    "storage_bucket": "namaz-lock.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982960213670:android:794c3562e059583fb2ae67",
+        "android_client_info": {
+          "package_name": "com.namazlock.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFyMpSNlhedNDpQ4Bi-PI8uu4cMJ6AR5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
