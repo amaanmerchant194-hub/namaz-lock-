@@ -74,7 +74,7 @@ class OnboardingActivity : AppCompatActivity() {
         profBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(0, dp(18), 0, 0); visibility = View.GONE; addView(nameIn); addView(pinIn) }
         permBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; visibility = View.GONE }
         holder = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER; layoutParams = LinearLayout.LayoutParams(-1, 0, 1f)
-            addView(iconBox); addView(titleTv); addView(bodyTv); addView(profBox); addView(ScrollView(this).apply { isVerticalScrollBarEnabled = false; addView(permBox) }, LinearLayout.LayoutParams(-1, -2)) }
+            addView(iconBox); addView(titleTv); addView(bodyTv); addView(profBox); addView(ScrollView(this@OnboardingActivity).apply { isVerticalScrollBarEnabled = false; addView(permBox) }, LinearLayout.LayoutParams(-1, -2)) }
         primary = button("") { onPrimary() }
         secondary = button("", false) { onSecondary() }
         dots = LinearLayout(this).apply { gravity = Gravity.CENTER }
